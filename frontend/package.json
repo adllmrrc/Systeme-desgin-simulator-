@@ -1,0 +1,20 @@
+{
+  "name": "system-simulator-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "node --check lib/presets.js"
+  },
+  "dependencies": {
+    "next": "15.3.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "reactflow": "^11.11.4",
+    "recharts": "^2.15.3",
+    "socket.io-client": "^4.8.1"
+  }
+}

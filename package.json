@@ -1,0 +1,19 @@
+{
+  "name": "system-simulator",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "engine"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "check": "npm run check -w engine && npm run check -w backend && npm run check -w frontend",
+    "test": "npm run test -w engine"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
